@@ -1,5 +1,5 @@
-chovendo = False
-nublado = True
+chovendo = True
+nublado = False
 if chovendo == True:
   print("Está chovendo, leve o guarda-chuva")
 else:
