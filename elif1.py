@@ -9,10 +9,34 @@ Dica:
 Use Variáveis, Input, Print, Float, 1 IF, 1 ELIF, 1 Else"""
 
 nota1 = float(input("Digite sua primeira nota: "))
+
+if nota1 < 0:
+    nota1 = 0
+    print("Número inválido corrigido para 0 ")
+elif nota1 > 10:
+    nota1 = 10
+    print("Número inválido corrigido para 10 ")
+
 nota2 = float(input("Digite sua segunda nota: "))
+
+if nota2 < 0:
+    nota2 = 0
+    print("Número inválido corrigido para 0 ")
+elif nota2 > 10:
+    nota2 = 10
+    print("Número inválido corrigido para 10 ")
+
 nota3 = float(input("Digite sua terceira nota: "))
 
+if nota3 < 0:
+    nota3 = 0
+    print("Número inválido corrigido para 0 ")
+elif nota3 > 10:
+    nota3 = 10
+    print("Número inválido corrigido para 10 ")
+
 media_final = round((nota1 + nota2 + nota3) / 3, 2 )
+
 
 if media_final < 5:
     print(f"Aluno reprovado, média {media_final}")
